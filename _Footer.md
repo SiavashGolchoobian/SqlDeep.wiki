@@ -1,0 +1,1 @@
+[Home](https://github.com/SiavashGolchoobian/SqlDeep/wiki) | [About](https://github.com/SiavashGolchoobian/SqlDeep/wiki/About-SqlDeep) | [Setup Guide](https://github.com/SiavashGolchoobian/SqlDeep/wiki/Setup-Guide) | Technical Docs Copyright © 2019-2021 SQL Deep team. [Documentation terms of use.](https://github.com/SiavashGolchoobian/SqlDeep/blob/main/LICENSE)
